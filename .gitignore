@@ -1,0 +1,5 @@
+/code_base/private/config.php
+/code_base/private/config.local.php
+/code_base/private/*.sqlite*
+/deployment/rackhost_upload/
+/.idea/
