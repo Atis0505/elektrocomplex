@@ -55,3 +55,6 @@ IntelliJ: nyisd meg a projektmappát; Settings → PHP alatt válaszd ki a PHP C
 A nyitó jelenet SVG-alapú, új külső függőséget nem használ. Görgetésre fokozatosan épül fel a villamos hálózat: L/N vezetékpár, FI-relé és elosztó, klíma/sütő/főzőlap, tetőn napelemek, végül a mérőszekrény. A ház rögzített nézetben marad, míg a bal oldali szövegek a szolgáltatási lépéseket mutatják. Mobilon a rajz a fejléc alá rögzül; egérrel fényfolt és finom perspektívareakció jelenik meg. A `prefers-reduced-motion` beállítást tiszteletben tartjuk.
 
 A változtatások külön ágon készülnek. A `main` ágban a dizájn előtti alapverzió megmaradt.
+
+## Expo Go előnézet
+A mobile_preview/ mappa Expo Go/WebView miniappot tartalmaz. Lásd a saját README-jét a helyi Wi-Fi indításhoz. A mobilos szerver a mintakonfigurációval és ELEKTRO_PREVIEW_READONLY=1 módban indítható; az éles adatbázist és beküldést ne tedd nyilvános tunnel mögé.
