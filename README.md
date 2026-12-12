@@ -49,3 +49,9 @@ IntelliJ: nyisd meg a projektmappát; Settings → PHP alatt válaszd ki a PHP C
 - `design_references/` – a küldött logó-változatok mintái
 - `deployment/` – Rackhost feltöltési csomag generálása
 - `tests/` – helyi integrációs ellenőrzések
+
+## Interaktív látványterv (design/immersive-electric-flow)
+
+A főnyitó rész egy önálló SVG-házat használ CSS-alapú kék és vörös áramlási pályákkal; nincs hozzá új JavaScript- vagy képkönyvtár. Egérrel a jelenet perspektívája és fényfoltja követi a kurzort, érintésnél rövid fényjelzés jelenik meg. Az oldalsó kettős áramjelző a görgetés arányában halad lefelé, a szolgáltatási és árkártyák pedig belépéskor jelennek meg és finoman reagálnak az egérre. A `prefers-reduced-motion` beállítást tiszteletben tartjuk.
+
+A változtatások külön ágon készülnek. A `main` ágban a dizájn előtti alapverzió megmaradt.

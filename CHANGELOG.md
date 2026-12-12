@@ -5,3 +5,7 @@
 - Megvalósult a kattintható naptár, egyórás időpontkérés, adatbázisba mentés és ugyanazon idősáv kétszeri foglalásának tiltása.
 - Elkészült a külön ajánlatkérő és egyszerű, tájékoztató 2D alaprajzvázlat.
 - Rackhost MySQL konfigurációs minta, upload script és helyi IntelliJ indítási útmutató került be.
+
+- Interaktív SVG-ház és áramlási animációk a főnyitó részben.
+- Kurzor/érintés reakció és görgetéshez kötött kék-vörös oldalsó áramjelző.
+- Finom, görgetéskor aktiválódó kártya-megjelenések, mozgáscsökkentési beállítás tiszteletben tartásával.
