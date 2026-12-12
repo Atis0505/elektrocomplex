@@ -9,3 +9,7 @@
 - Interaktív SVG-ház és áramlási animációk a főnyitó részben.
 - Kurzor/érintés reakció és görgetéshez kötött kék-vörös oldalsó áramjelző.
 - Finom, görgetéskor aktiválódó kártya-megjelenések, mozgáscsökkentési beállítás tiszteletben tartásával.
+
+## 2026-12-12
+- A főoldal görgetésvezérelt, rögzített villamos rendszerjelenetet kapott: fázis- és nullavezeték, FI-relé/elosztó, klíma/sütő/főzőlap, napelemek és mérőszekrény fokozatos kirajzolásával.
+- A szakaszok feliratai, állapotjelzői és vonalrajzolásai szinkronban követik a görgetést; érintőképernyős fókusz és csökkentett mozgás beállítás is támogatott.

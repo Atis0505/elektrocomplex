@@ -52,6 +52,6 @@ IntelliJ: nyisd meg a projektmappát; Settings → PHP alatt válaszd ki a PHP C
 
 ## Interaktív látványterv (design/immersive-electric-flow)
 
-A főnyitó rész egy önálló SVG-házat használ CSS-alapú kék és vörös áramlási pályákkal; nincs hozzá új JavaScript- vagy képkönyvtár. Egérrel a jelenet perspektívája és fényfoltja követi a kurzort, érintésnél rövid fényjelzés jelenik meg. Az oldalsó kettős áramjelző a görgetés arányában halad lefelé, a szolgáltatási és árkártyák pedig belépéskor jelennek meg és finoman reagálnak az egérre. A `prefers-reduced-motion` beállítást tiszteletben tartjuk.
+A nyitó jelenet SVG-alapú, új külső függőséget nem használ. Görgetésre fokozatosan épül fel a villamos hálózat: L/N vezetékpár, FI-relé és elosztó, klíma/sütő/főzőlap, tetőn napelemek, végül a mérőszekrény. A ház rögzített nézetben marad, míg a bal oldali szövegek a szolgáltatási lépéseket mutatják. Mobilon a rajz a fejléc alá rögzül; egérrel fényfolt és finom perspektívareakció jelenik meg. A `prefers-reduced-motion` beállítást tiszteletben tartjuk.
 
 A változtatások külön ágon készülnek. A `main` ágban a dizájn előtti alapverzió megmaradt.
